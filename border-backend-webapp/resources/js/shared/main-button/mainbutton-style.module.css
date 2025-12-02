@@ -1,0 +1,15 @@
+.mainButton {
+    position: fixed;
+    z-index: 3;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--vkui--color_background_content, #fff);
+    border-top: 1px solid #eaf0f5;
+    padding: 12px;  /* Базовый padding (без 30px снизу, или ваш дефолт для Android/PC) */
+}
+
+/* Условный padding только для iOS/macOS */
+.iosMacos {
+    padding: 12px 25px 30px;  /* Специфический для iOS/macOS */
+}

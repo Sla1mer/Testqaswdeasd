@@ -1,0 +1,41 @@
+.aboutProjectButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    height: 36px;
+    padding: 0 16px;
+    border-radius: var(--vkui--size_border_radius--regular);
+    background: var(--vkui--color_background_accent_themed_alpha);
+    color: var(--vkui--color_text_contrast, #fff);
+    font: inherit;
+    font-weight: 500;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.noBorder {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.aboutProjectButton:hover {
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.aboutProjectButton:link,
+.aboutProjectButton:visited,
+.aboutProjectButton:active {
+    color: white;
+    text-decoration: none;
+}
+
+.aboutProjectButton span {
+    color: var(--vkui--color_text_accent_themed);
+}

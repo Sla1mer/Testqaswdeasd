@@ -1,0 +1,41 @@
+/* Контейнер для свитчеров */
+.switch-container {
+    display: flex;
+    flex-wrap: wrap; /* Разрешаем перенос элементов */
+    gap: 10px; /* Отступы между свитчерами */
+}
+
+/* Каждая ячейка с свитчером */
+.switch-cell {
+    width: calc(50% - 5px); /* Два элемента в строке с отступом */
+    box-sizing: border-box; /* Учитываем отступы в ширине */
+}
+
+.datetimeBox {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+button {
+    margin: 10px 0;
+}
+
+.switchContainer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px 12px;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0 10px;
+}
+
+.switchCell {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}

@@ -1,0 +1,136 @@
+/* Основной контейнер чата */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+/* Область сообщений */
+.messages-area {
+    flex: 1;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 120px;
+}
+
+/* Общие стили для сообщений */
+.message {
+    max-width: 80%;
+    padding: 8px 12px;
+    border-radius: 12px;
+    margin-bottom: 4px;
+    word-wrap: break-word;
+}
+
+/* Сообщение пользователя */
+.user-message {
+    align-self: flex-end;
+    border-radius: 12px 12px 0 12px;
+}
+
+/* Сообщение AI */
+.ai-message {
+    align-self: flex-start;
+    border-radius: 12px 12px 12px 0;
+}
+
+/* Временная метка сообщения */
+.message-time {
+    font-size: 0.8em;
+    opacity: 0.7;
+    text-align: right;
+    margin-top: 4px;
+}
+
+/* Индикатор загрузки */
+.loading-indicator {
+    align-self: flex-start;
+    max-width: 80%;
+    padding: 8px 12px;
+}
+
+.ai-container .tgui-8ca550c2fc85eff5 {
+    padding: 0;
+}
+
+/* Форма ввода */
+.input-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    position: fixed;
+    background: var(--vkui--color_background_content);
+    bottom: 0;
+    padding: 20px 0;
+    right: 0;
+    padding-right: 7px;
+}
+
+.input-form > :first-child {
+    flex: 1;
+}
+
+/* Поле ввода */
+.input-field {
+    flex: 1;
+    border-radius: 10px;
+    padding: 8px 12px;
+    border: none;
+}
+
+/* Кнопка отправки */
+.send-button {
+    background-color: #0088cc;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.send-icon {
+    width: 24px;
+    height: 24px;
+    fill: white;
+}
+
+.send-button:hover {
+    background-color: #007bbd;
+    cursor: pointer;
+}
+
+.send-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.ai-message strong {
+    font-weight: bold;
+}
+
+.ai-message ul,
+.ai-message ol {
+    padding-left: 20px;
+    margin: 8px 0;
+}
+
+.ai-message li {
+    margin-bottom: 4px;
+}
+
+/* Стили для цитат из чатов */
+.ai-message blockquote {
+    /*border-left: 3px solid var(--tg-theme-button-color);*/
+    padding-left: 12px;
+    margin: 8px 0;
+    /*color: var(--tg-theme-hint-color);*/
+}
